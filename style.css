@@ -409,7 +409,7 @@ img.about-image {
   .history-image {
     margin: 15px auto 25px;
   }
-
+}
 /* Responsive Design */
 
 /* Global box sizing prevents padding and borders from causing unwanted horizontal overflow. */
@@ -531,10 +531,5 @@ input:focus-visible {
 
   footer {
     padding: 15px 10px;
-  }
-}
-
-  .history-image img {
-    max-height: 300px;
   }
 }
