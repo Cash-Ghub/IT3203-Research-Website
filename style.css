@@ -535,3 +535,8 @@ input:focus-visible {
 main {
   overflow-wrap: break-word;
 }
+
+main a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
