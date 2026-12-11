@@ -385,4 +385,3 @@ document.getElementById("resetBtn").addEventListener("click", function() {
         top: 0,
         behavior: "smooth"
     });
-});
