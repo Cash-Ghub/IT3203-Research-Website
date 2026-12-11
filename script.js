@@ -341,6 +341,7 @@
         behavior: "smooth",
         block: "start"
         });
+    }
 
     form.addEventListener("submit", function(event) {
         event.preventDefault();
