@@ -358,7 +358,6 @@ document.getElementById("resetBtn").addEventListener("click", function() {
     quizStarted = true;
     timeRemaining = TIME_LIMIT;
     startTime = Date.now();
-    });
 
     // Hide results and show quiz again
     startScreen.hidden = true;
