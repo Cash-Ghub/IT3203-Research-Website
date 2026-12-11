@@ -1,5 +1,4 @@
-<script>
-    // Quiz settings
+// Quiz settings
     const TIME_LIMIT = 10 * 60;
     const PASSING_SCORE = 7;
 
@@ -387,5 +386,3 @@ document.getElementById("resetBtn").addEventListener("click", function() {
         behavior: "smooth"
     });
 });
-
-</script>
