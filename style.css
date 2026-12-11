@@ -530,3 +530,8 @@ input:focus-visible {
     padding: 15px 10px;
   }
 }
+
+/* Prevents the URLS on the references page from horizontally overflowing. */
+main {
+  overflow-wrap: break-word;
+}
