@@ -526,10 +526,6 @@ input:focus-visible {
     min-height: 44px;
   }
 
-  .history-image img {
-    max-height: 300px;
-  }
-
   footer {
     padding: 15px 10px;
   }
